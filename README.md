@@ -4,19 +4,21 @@
 
 # HandoffGlass
 
-**On-screen annotations and guidance for agents**
+**A visual handoff layer between agents and people**
 
 [**English**](README.md) · [简体中文](README.zh-CN.md)
 
 </div>
 
-Once your agent finds a control with Computer Use, it can call HandoffGlass to circle a button, point to a menu, or highlight a field in the app you’re using. When it needs you to take an action, a card beside the mark shows the next step.
+When an agent needs you to complete a step in a desktop application, a text instruction alone can be difficult to follow. HandoffGlass lets the agent mark the actual control on your screen and show the next action beside it. After you respond, the agent can independently verify the result and continue.
+
+It is a desktop-local visual handoff tool for existing agents, with native Codex integration and documented interfaces for other hosts.
 
 ![HandoffGlass outlines the Daily reminder switch and shows the confirmation card](assets/desktop-guidance-en.png)
 
 *In a sample app, the agent circles the Daily reminder switch and asks you to turn it on.*
 
-## Install in Codex · 一句话安装
+## Install in Codex
 
 Copy this into a chat with your local Codex agent:
 
@@ -24,19 +26,17 @@ Copy this into a chat with your local Codex agent:
 Install HandoffGlass as a native plugin in my local Codex. Follow https://github.com/BurntRoses/handoffglass/blob/main/docs/INSTALL_AGENT.md, check the installation, and tell me how to verify the connection in a new chat.
 ```
 
-也可以直接发给本机 Codex：
-
-```text
-请按 https://github.com/BurntRoses/handoffglass/blob/main/docs/INSTALL_AGENT.md 在我的本机 Codex 安装 HandoffGlass 原生插件，检查安装是否成功，并告诉我怎么在新聊天里确认连接。
-```
 
 The plugin runs on your desktop. You can open a new chat after installation to load its tools. See the [Codex setup guide](docs/CODEX_PLUGIN.md) for manual installation or [other supported hosts](docs/HARNESS_PLUGINS.md).
 
 ## Features
 
-- **Quick annotations** When a mark is enough, the agent can draw it while you keep using the app.
-- **Follow-through** Select “I completed this” so the agent can check the result in the app and continue. Select “I couldn’t find it” so it can look again and update the mark.
-- **Adaptive colors** HandoffGlass uses available background colors to choose a contrasting mark. Light and dark outlines keep its edges clear.
+- **Quick annotations:** When a mark is enough, the agent can draw it while you keep using the app.
+- **Follow-through:** Select “I completed this” so the agent can check the result in the app and continue. Select “I couldn’t find it” so it can look again and update the mark.
+- **Adaptive colors:** HandoffGlass uses available background colors to choose a contrasting mark. Light and dark outlines keep its edges clear.
+- **Human decision and verification:** A user-reported completion remains separate from independently verified application state; the agent can recheck the target before continuing.
+- **Local preferences:** Save visual style, motion, language and density on your device. Preferences are user-managed, rather than inferred from screen contents or chat history. See [local memory](docs/LOCAL_FIRST_MEMORY.md).
+- **Reusable integration:** Agents invoke standardized handoff tools instead of having to implement their own overlay and response flow. See [host integration](docs/HARNESS_PLUGINS.md).
 
 **Example prompt**
 
