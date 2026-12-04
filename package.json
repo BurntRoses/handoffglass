@@ -100,5 +100,9 @@
   "optionalDependencies": {
     "electron": "^44.10.2"
   },
-  "main": "src/desktop/app.mjs"
+  "main": "src/desktop/app.mjs",
+  "overrides": {
+    "tar": "^8.0.2",
+    "cross-spawn": "^7.1.0"
+  }
 }
